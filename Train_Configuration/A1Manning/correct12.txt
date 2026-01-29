@@ -1,0 +1,10 @@
+Welcome to the train yard
+******************************************************************************
+
+Main train cars:
+======================
+'<Red, 5>',  '<Purple, 5>',  '<Purple, 7>',  '<Yellow, 7>',  '<Yellow, 3>',  '<Yellow, 9>',  '<Blue, 9>',  '<Blue, 4>',  '<Green, 4>',  '<Green, 1>'
+
+Left in the queue:
+======================
+Queue:  

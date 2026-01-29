@@ -1,0 +1,12 @@
+Welcome to the train yard
+******************************************************************************
+
+It is impossible to place the remaining Train Cars
+
+Main train cars:
+======================
+'<Blue, 1>'
+
+Left in the queue:
+======================
+Queue:  '<Green, 2>'
